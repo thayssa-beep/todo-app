@@ -3,5 +3,5 @@
 Sistema de gerenciamento de tarefas em Python.
 
 ## Dupla
-- Dev A: 
-- Dev B: 
+- Dev A: Olivia Salgado
+- Dev B: Gabriel Agrizzi
